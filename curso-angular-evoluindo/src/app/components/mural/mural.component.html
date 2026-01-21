@@ -1,0 +1,31 @@
+<section class="container">
+    <header class="header d-flex">
+        <div class="search-thought">
+            <input
+                type="search"
+                class="filter"
+                placeholder="Buscar pensamentos..."
+                autofocus
+                [(ngModel)]="filter"
+                (keyup)="searchThought()"
+            >
+            <img src="/assets/images/lupa.png" alt="lupa azul">
+        </div>
+        <h2 class="ff-inter">{{ title }}</h2>
+        <div class="buttons">
+            <button class="button" (click)="allCards()">Todos os pensamentos</button>
+            <button class="button" (click)="favoriteCards()">Pensamento Favoritos</button>
+            <button routerLink="/create-card" class="button">Adicionar pensamento</button>
+        </div>
+    </header>
+    <div class="mural" *ngIf="pensamentos && pensamentos.length > 0, else semPensamentos">
+        <app-card *ngFor="let pensamento of pensamentos" [pensamento]="pensamento" [cardList]="pensamentos"></app-card>
+    </div>
+</section>
+<app-load-more-button [showingAll]="showingAll" (click)="loadMore()"></app-load-more-button>
+
+<ng-template #semPensamentos>
+    <div class="ff-inter sem-pensamentos">
+        <p>Sem pensamentos registrados.</p>
+    </div>
+</ng-template>

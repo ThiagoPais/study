@@ -1,0 +1,16 @@
+<div class="pensamento {{ pensamento.modelo }} ff-roboto" [ngClass]="cardSize()">
+    <img src="/assets/images/{{ pensamento.modelo }}.png" alt="Aspas coloridas">
+    <p class="conteudo">{{ pensamento.conteudo }}</p>
+    <p class="autoria"><b>{{ pensamento.autoria }}</b></p>
+    <div class="acoes">
+        <button class="card-button" (click)="favoriteCard(pensamento)">
+            <img src="assets/images/fav-icon-{{ favStatus() }}.png" alt="Botão de favorito">
+        </button>
+        <button class="card-button" routerLink="/edit-card/{{ pensamento.id }}">
+            <img src="assets/images/icone-editar.png" alt="Botão de editar">
+        </button>
+        <button class="card-button" routerLink="/delete-card/{{ pensamento.id }}">
+            <img src="assets/images/icone-excluir.png" alt="Botão de excluir">
+        </button>
+    </div>
+</div>

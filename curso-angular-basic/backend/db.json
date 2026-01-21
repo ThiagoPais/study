@@ -1,0 +1,83 @@
+{
+  "pensamentos": [
+    {
+      "id": 1,
+      "conteudo": "Meu primeiro pensamento",
+      "autoria": "Thiago",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 2,
+      "conteudo": "Lontrinha é lindinha",
+      "autoria": "Pitu",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 3,
+      "conteudo": "Meu terceiro pensamento",
+      "autoria": "João",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 4,
+      "conteudo": "Meu quarto pensamento vagueia por paisagens imaginárias, onde rios de chocolate correm ao lado de montanhas de sorvete. As árvores são feitas de algodão-doce e o céu é pintado com as cores vibrantes de um pôr do sol eterno. Neste mundo, a lógica se curva à fantasia e os sonhos se tornam a única realidade palpável.",
+      "autoria": "Ana",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 5,
+      "conteudo": "Meu quinto pensamento",
+      "autoria": "Carlos",
+      "modelo": "modelo2"
+    },
+    {
+      "conteudo": "Testando o método patch",
+      "autoria": "Ninguém",
+      "modelo": "modelo2",
+      "id": 6
+    },
+    {
+      "conteudo": "Outro post",
+      "autoria": "Alguém",
+      "modelo": "modelo3",
+      "id": 7
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Thiago",
+      "email": "thiago@example.com"
+    },
+    {
+      "id": 2,
+      "nome": "Pitu",
+      "email": "pitu@example.com"
+    },
+    {
+      "id": 3,
+      "nome": "João",
+      "email": "joao@example.com"
+    },
+    {
+      "id": 4,
+      "nome": "Ana",
+      "email": "ana@example.com"
+    },
+    {
+      "id": 5,
+      "nome": "Carlos",
+      "email": "carlos@example.com"
+    },
+    {
+      "id": 6,
+      "nome": "Ninguém",
+      "email": "ninguem@example.com"
+    },
+    {
+      "id": 7,
+      "nome": "Alguém",
+      "email": "alguem@example.com"
+    }
+  ]
+}

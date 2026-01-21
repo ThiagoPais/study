@@ -1,0 +1,7 @@
+<div class="center" *ngIf="!showingAll; else noMoreCards">
+    <button class="button load-more">Carregar Mais</button>
+</div>
+
+<ng-template #noMoreCards>
+    <p class="center-message ff-inter">Não há mais pensamentos para carregar.</p>
+</ng-template>
